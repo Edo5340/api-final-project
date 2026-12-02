@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Final</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">
+        <img
+          src="./icons/fork-icon-logo-vector-design_810420-369(1).jpg"
+          width="60px"
+          alt="fork image"
+          class="logo--img"
+        />
+        <div class="logo--title"><b>Cooked</b></div>
+      </div>
+      <form class="search-form" id="searchForm">
+        <div class="search-form__group">
+          <input
+            class="search-form__input"
+            type="text"
+            id="search-inp"
+            placeholder="Search recipes..."
+            required
+          />
+
+          <button class="search-form__button" type="submit" aria-label="Search">
+            <svg
+              width="20px"
+              height="20px"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19C12.8487 19 14.551 18.3729 15.9056 17.3199L19.2929 20.7071C19.6834 21.0976 20.3166 21.0976 20.7071 20.7071C21.0976 20.3166 21.0976 19.6834 20.7071 19.2929L17.3199 15.9056C18.3729 14.551 19 12.8487 19 11C19 6.58172 15.4183 3 11 3ZM5 11C5 7.68629 7.68629 5 11 5C14.3137 5 17 7.68629 17 11C17 14.3137 14.3137 17 11 17C7.68629 17 5 14.3137 5 11Z"
+                fill="#152C70"
+              />
+            </svg>
+          </button>
+        </div>
+      </form>
+    </nav>
+
+    <main>
+      <div class="controls">
+        <p id="results-info" class="resultsInfo"><span>Showing: </span>Recipe</p>
+        <div>
+          <label for="sort-select">Sort:</label>
+          <select id="sort-select">
+            <option value="default">Default</option>
+            <option value="a-z">A - Z</option>
+            <option value="z-a">Z - A</option>
+            <option value="newest">Newest</option>
+            <option value="oldest">Oldest</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="recipe-display" id="recipe-disp">
+        <!-- this is where the search results are displayed -->
+        <!-- replace the hardcoded values below with dynamic data from your API.  Hint: use .map inside your javascript file (i.e. script.js)-->
+        <div class="recipe-card">
+          <img
+            class="recipe-card__img"
+            src="https://www.themealdb.com/images/media/meals/0wmns51784837949.jpg"
+            alt=""
+          />
+          <h2 class="recipe-card__title">Gingerbread Waffles</h2>
+          <p class="recipe-card__country"></p>
+          <p class="recipe-card__source">https://estoniancuisine.com</p>
+        </div>
+        <div class="recipe-card">
+          <img
+            class="recipe-card__img"
+            src="https://www.themealdb.com/images/media/meals/ytogg31784397116.jpg"
+            alt=""
+          />
+          <h2 class="recipe-card__title">Gallo pinto</h2>
+          <p class="recipe-card__country"></p>
+          <p class="recipe-card__source">https://www.recipesfromcostarica.com</p>
+        </div>
+        <div class="recipe-card">
+          <img
+            class="recipe-card__img"
+            src="https://www.themealdb.com/images/media/meals/v5jrnn1764362830.jpg"
+            alt=""
+          />
+          <h2 class="recipe-card__title">Raspberry mousse</h2>
+          <p class="recipe-card__country"></p>
+          <p class="recipe-card__source">https://www.bbcgoodfood.com</p>
+        </div>
+        <div class="recipe-card">
+          <img
+            class="recipe-card__img"
+            src="https://www.themealdb.com/images/media/meals/xrttsx1487339558.jpg"
+            alt=""
+          />
+          <h2 class="recipe-card__title">Lamb Biryani</h2>
+          <p class="recipe-card__country"></p>
+          <p class="recipe-card__source">http://www.relishthebite.com</p>
+        </div>
+        <div class="recipe-card">
+          <img
+            class="recipe-card__img"
+            src="https://www.themealdb.com/images/media/meals/1544384070.jpg"
+            alt=""
+          />
+          <h2 class="recipe-card__title">Peanut Butter Cookies</h2>
+          <p class="recipe-card__country"></p>
+          <p class="recipe-card__source">https://tasty.co/</p>
+        </div>
+        <div class="recipe-card">
+          <img
+            class="recipe-card__img"
+            src="https://www.themealdb.com/images/media/meals/sxrpws1511555907.jpg"
+            alt=""
+          />
+          <h2 class="recipe-card__title">Lamb and Potato Pie</h2>
+          <p class="recipe-card__country">British</p>
+          <p class="recipe-card__source">https://www.bbc.co.uk</p>
+        </div>
+        <div class="recipe-card">
+          <img
+            class="recipe-card__img"
+            src="https://www.themealdb.com/images/media/meals/vwuprt1511813703.jpg"
+            alt=""
+          />
+          <h2 class="recipe-card__title">Nanaimo Bars</h2>
+          <p class="recipe-card__country">Canadian</p>
+          <p class="recipe-card__source">https://www.bbcgoodfood.com</p>
+        </div>
+        <div class="recipe-card">
+          <img
+            class="recipe-card__img"
+            src="https://www.themealdb.com/images/media/meals/kpiu4t1782242131.jpg"
+            alt=""
+          />
+          <h2 class="recipe-card__title">Macaroni Pie</h2>
+          <p class="recipe-card__country"></p>
+          <p class="recipe-card__source">https://www.totallybarbados.com</p>
+        </div>
+        <!-- replace the hardcoded values above with dynamic data from your API.  Hint: use .map -->
+      </div>
+    </main>
+
+    <footer>
+      <p>Created by echoBravo. Powered by Themealdb.com</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
